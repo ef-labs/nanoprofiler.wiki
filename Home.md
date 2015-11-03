@@ -9,6 +9,7 @@ NanoProfiler also provides a wonderful view-result Web UI supports view latest p
 Installation
 ------------
 Find NanoProfiler on nuget.org: http://nuget.org/packages?q=NanoProfiler
+
 You will find at least 6 nuget packages:
 * NanoProfiler - The core profiling feature which works for non-web applications without DB profiling support;
 * NanoProfiler.Data - Depends on NanoProfiler package, provides additional DB profiling support;
