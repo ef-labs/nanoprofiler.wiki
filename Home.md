@@ -6,8 +6,8 @@ NanoProfiler is a light weight profiling library written in C# which requires .N
 NanoProfiler itself implements the core profiling feature and a simple implementation for persisting results via slf4net. If you want better profiling result management feature, you could implement the IProfilingStorage interface by yourself.
 NanoProfiler also provides a wonderful view-result Web UI supports view latest profiling results in a tree-timeline view (simply visit ~/nanoprofiler/view in your web application).
 
-Installing NanoProfiler
------------------------
+Installation
+------------
 Find NanoProfiler on nuget.org: http://nuget.org/packages?q=NanoProfiler
 You will find at least 6 nuget packages:
 NanoProfiler - The core profiling feature which works for non-web applications without DB profiling support;
